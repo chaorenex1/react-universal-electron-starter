@@ -13,7 +13,7 @@ export interface EmptyStateProps {
   className?: string;
 }
 
-export function EmptyState(props: EmptyStateProps): JSX.Element {
+export function EmptyState(props: EmptyStateProps) {
   const { title = '暂无数据', description, icon, action, className } = props;
   return (
     <div

@@ -17,7 +17,7 @@ export interface AppShellProps {
 }
 
 /** 应用骨架：header + sidebar + content + aside + footer 五区 */
-export function AppShell(props: AppShellProps): JSX.Element {
+export function AppShell(props: AppShellProps) {
   const { className, header, sidebar, aside, footer, children } = props;
   return (
     <div className={cn('flex min-h-screen flex-col bg-background text-foreground', className)}>

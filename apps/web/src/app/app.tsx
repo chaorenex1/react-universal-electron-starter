@@ -4,7 +4,7 @@ import { ErrorBoundary } from './error-boundary';
 import { Providers } from './providers';
 import { router } from './router';
 
-export function App(): JSX.Element {
+export function App() {
   return (
     <ErrorBoundary>
       <Providers>

@@ -56,16 +56,10 @@ export const SheetContent = forwardRef<
 ));
 SheetContent.displayName = DialogPrimitive.Content.displayName;
 
-export const SheetHeader = ({
-  className,
-  ...props
-}: HTMLAttributes<HTMLDivElement>): JSX.Element => (
+export const SheetHeader = ({ className, ...props }: HTMLAttributes<HTMLDivElement>) => (
   <div className={cn('flex flex-col space-y-2 text-center sm:text-left', className)} {...props} />
 );
-export const SheetFooter = ({
-  className,
-  ...props
-}: HTMLAttributes<HTMLDivElement>): JSX.Element => (
+export const SheetFooter = ({ className, ...props }: HTMLAttributes<HTMLDivElement>) => (
   <div
     className={cn('flex flex-col-reverse sm:flex-row sm:justify-end sm:space-x-2', className)}
     {...props}

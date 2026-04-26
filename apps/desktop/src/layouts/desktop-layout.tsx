@@ -2,7 +2,7 @@ import { AppShell, Sidebar, StatusBar, WindowTitlebar } from '@repo/ui';
 import { useEffect, useState } from 'react';
 import { Outlet } from 'react-router-dom';
 
-export function DesktopLayout(): JSX.Element {
+export function DesktopLayout() {
   const [version, setVersion] = useState('-');
   const [maximized, setMaximized] = useState(false);
 

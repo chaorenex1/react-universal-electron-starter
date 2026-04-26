@@ -1,7 +1,7 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@repo/ui';
 import { useEffect, useState } from 'react';
 
-export default function Dashboard(): JSX.Element {
+export default function Dashboard() {
   const [version, setVersion] = useState('-');
   const [platform, setPlatform] = useState('-');
 

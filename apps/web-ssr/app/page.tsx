@@ -1,7 +1,7 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@repo/ui';
 import Link from 'next/link';
 
-export default function HomePage(): JSX.Element {
+export default function HomePage() {
   return (
     <main className="mx-auto max-w-3xl px-6 py-10">
       <h1 className="mb-2 text-3xl font-semibold">React Universal Electron Starter</h1>

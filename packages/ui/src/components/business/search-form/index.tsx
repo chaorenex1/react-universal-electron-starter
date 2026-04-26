@@ -23,7 +23,7 @@ export function SearchForm({
   resetText = '重置',
   children,
   ...rest
-}: SearchFormProps): JSX.Element {
+}: SearchFormProps) {
   return (
     <form className={cn('flex flex-wrap items-end gap-3', className)} onSubmit={onSubmit} {...rest}>
       {children}

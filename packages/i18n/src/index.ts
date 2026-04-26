@@ -1,7 +1,7 @@
 /**
  * @repo/i18n 入口：i18next + react-i18next 封装
  */
-import i18n, { type i18n as I18nInstance } from 'i18next';
+import i18n, { type Resource, type i18n as I18nInstance } from 'i18next';
 import LanguageDetector from 'i18next-browser-languagedetector';
 import { initReactI18next, useTranslation } from 'react-i18next';
 
@@ -37,7 +37,7 @@ export function initI18n(options: InitI18nOptions = {}): I18nInstance {
     resources = {},
   } = options;
 
-  const merged: Record<string, Record<string, unknown>> = { ...baseResources };
+  const merged: Resource = { ...baseResources };
   for (const [locale, ns] of Object.entries(resources)) {
     merged[locale] = { ...(merged[locale] ?? {}), ...ns };
   }

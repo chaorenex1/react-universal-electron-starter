@@ -9,6 +9,6 @@
     "useDefineForClassFields": true,
     "allowImportingTsExtensions": false,
     "noEmit": false,
-    "types": ["vite/client"]
+    "types": ["react", "react-dom"]
   }
 }

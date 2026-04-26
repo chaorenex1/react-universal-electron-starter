@@ -21,5 +21,8 @@
   "dependencies": {
     "@repo/types": "workspace:*",
     "@repo/utils": "workspace:*"
+  },
+  "devDependencies": {
+    "@repo/tsconfig": "workspace:*"
   }
 }

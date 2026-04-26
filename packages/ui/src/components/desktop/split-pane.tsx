@@ -15,7 +15,7 @@ export interface SplitPaneProps {
   second: ReactNode;
 }
 
-export function SplitPane(props: SplitPaneProps): JSX.Element {
+export function SplitPane(props: SplitPaneProps) {
   const {
     direction = 'horizontal',
     initial = 240,

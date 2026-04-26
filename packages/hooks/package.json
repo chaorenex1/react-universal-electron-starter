@@ -22,6 +22,9 @@
     "@repo/utils": "workspace:*"
   },
   "peerDependencies": {
-    "react": "^18.3.0"
+    "react": "^19.2.1"
+  },
+  "devDependencies": {
+    "@repo/tsconfig": "workspace:*"
   }
 }

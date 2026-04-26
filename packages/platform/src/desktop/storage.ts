@@ -8,14 +8,13 @@ interface ElectronStorageBridge {
   clear: () => Promise<void>;
 }
 
-declare global {
-  interface Window {
-    electron?: { storage?: ElectronStorageBridge };
-  }
-}
+type ElectronWindow = Window & {
+  electron?: { storage?: ElectronStorageBridge };
+};
 
 function getBridge(): ElectronStorageBridge {
-  const bridge = typeof window !== 'undefined' ? window.electron?.storage : undefined;
+  const bridge =
+    typeof window !== 'undefined' ? (window as ElectronWindow).electron?.storage : undefined;
   if (!bridge) throw new Error('electron storage bridge 未注入');
   return bridge;
 }

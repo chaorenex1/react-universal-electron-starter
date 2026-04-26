@@ -5,14 +5,13 @@ interface ElectronFileBridge {
   pick: (options: PickOptions) => Promise<PickedFile[]>;
 }
 
-declare global {
-  interface Window {
-    electron?: { file?: ElectronFileBridge };
-  }
-}
+type ElectronWindow = Window & {
+  electron?: { file?: ElectronFileBridge };
+};
 
 function getBridge(): ElectronFileBridge {
-  const bridge = typeof window !== 'undefined' ? window.electron?.file : undefined;
+  const bridge =
+    typeof window !== 'undefined' ? (window as ElectronWindow).electron?.file : undefined;
   if (!bridge) throw new Error('electron file bridge 未注入');
   return bridge;
 }

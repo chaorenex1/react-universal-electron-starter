@@ -1,7 +1,7 @@
 import { AppShell, Header, Sidebar } from '@repo/ui';
 import { Outlet } from 'react-router-dom';
 
-export function PcLayout(): JSX.Element {
+export function PcLayout() {
   return (
     <AppShell
       header={

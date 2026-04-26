@@ -9,7 +9,7 @@ interface IdeLayoutProps {
   right?: ReactNode;
 }
 
-export function IdeLayout({ left, center, right }: IdeLayoutProps): JSX.Element {
+export function IdeLayout({ left, center, right }: IdeLayoutProps) {
   return (
     <SplitPane
       first={left}

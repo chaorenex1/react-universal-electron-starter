@@ -17,5 +17,8 @@
   "scripts": {
     "lint": "eslint src",
     "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@repo/tsconfig": "workspace:*"
   }
 }

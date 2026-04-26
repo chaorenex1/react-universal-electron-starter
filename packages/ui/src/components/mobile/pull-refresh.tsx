@@ -15,7 +15,7 @@ export interface PullRefreshProps {
   className?: string;
 }
 
-export function PullRefresh(props: PullRefreshProps): JSX.Element {
+export function PullRefresh(props: PullRefreshProps) {
   const { threshold = 60, onRefresh, children, className } = props;
   const [pulling, setPulling] = useState(false);
   const [distance, setDistance] = useState(0);

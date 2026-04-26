@@ -18,7 +18,7 @@ export interface AuthGuardProps {
 }
 
 /** 简单的 RBAC 守卫，业务侧包在受保护路由外 */
-export function AuthGuard(props: AuthGuardProps): JSX.Element {
+export function AuthGuard(props: AuthGuardProps) {
   const {
     isAuthenticated,
     roles = [],

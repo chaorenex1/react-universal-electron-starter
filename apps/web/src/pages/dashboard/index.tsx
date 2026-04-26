@@ -1,6 +1,6 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@repo/ui';
 
-export default function Dashboard(): JSX.Element {
+export default function Dashboard() {
   return (
     <div className="space-y-6">
       <div>

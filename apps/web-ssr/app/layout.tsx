@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: 'React Universal Electron Starter — SSR 子应用',
 };
 
-export default function RootLayout({ children }: { children: ReactNode }): JSX.Element {
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="zh-CN" suppressHydrationWarning>
       <body className="bg-background text-foreground">

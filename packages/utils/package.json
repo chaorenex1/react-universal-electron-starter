@@ -23,6 +23,7 @@
     "lodash-es": "^4.17.21"
   },
   "devDependencies": {
+    "@repo/tsconfig": "workspace:*",
     "@types/lodash-es": "^4.17.12"
   }
 }

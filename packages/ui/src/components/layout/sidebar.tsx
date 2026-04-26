@@ -16,7 +16,7 @@ export function Sidebar({
   className,
   children,
   ...rest
-}: SidebarProps): JSX.Element {
+}: SidebarProps) {
   return (
     <aside
       className={cn('flex flex-col border-r bg-background transition-all duration-200', className)}

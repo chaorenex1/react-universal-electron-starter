@@ -3,7 +3,7 @@ import { Home, Settings } from 'lucide-react';
 import { useState } from 'react';
 import { Outlet, useLocation, useNavigate } from 'react-router-dom';
 
-export function MobileLayout(): JSX.Element {
+export function MobileLayout() {
   const location = useLocation();
   const navigate = useNavigate();
   const [active, setActive] = useState(location.pathname === '/settings' ? 'settings' : 'home');

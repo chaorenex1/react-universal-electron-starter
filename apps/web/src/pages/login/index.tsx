@@ -6,7 +6,7 @@ import { AuthLayout } from '../../layouts/auth-layout';
 
 type LoginInput = authValidators.LoginInput;
 
-export default function Login(): JSX.Element {
+export default function Login() {
   const form = useForm<LoginInput>({
     defaultValues: { username: '', password: '', remember: false },
   });

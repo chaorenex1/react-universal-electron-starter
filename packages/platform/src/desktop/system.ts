@@ -7,14 +7,13 @@ interface ElectronSystemBridge {
   notify: (title: string, body?: string) => Promise<void>;
 }
 
-declare global {
-  interface Window {
-    electron?: { system?: ElectronSystemBridge };
-  }
-}
+type ElectronWindow = Window & {
+  electron?: { system?: ElectronSystemBridge };
+};
 
 function getBridge(): ElectronSystemBridge {
-  const bridge = typeof window !== 'undefined' ? window.electron?.system : undefined;
+  const bridge =
+    typeof window !== 'undefined' ? (window as ElectronWindow).electron?.system : undefined;
   if (!bridge) throw new Error('electron system bridge 未注入');
   return bridge;
 }

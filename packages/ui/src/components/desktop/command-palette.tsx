@@ -17,7 +17,7 @@ export interface CommandPaletteProps {
   children?: ReactNode;
 }
 
-export function CommandPalette(props: CommandPaletteProps): JSX.Element {
+export function CommandPalette(props: CommandPaletteProps) {
   const { open, onOpenChange, placeholder = '输入命令...', children } = props;
   const [internalOpen, setInternalOpen] = useState(false);
   const isControlled = open !== undefined;

@@ -19,7 +19,7 @@ export const useAppStore = create<AppStoreState>()(
     }),
     {
       name: STORAGE_KEYS.AppState,
-      storage: webStorage<AppStoreState>(),
+      storage: webStorage<Partial<AppStoreState>>(),
       partialize: (state) =>
         ({
           mode: state.mode,

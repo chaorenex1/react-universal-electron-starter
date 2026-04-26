@@ -16,7 +16,7 @@ export interface MobileTabbarProps {
   className?: string;
 }
 
-export function MobileTabbar(props: MobileTabbarProps): JSX.Element {
+export function MobileTabbar(props: MobileTabbarProps) {
   const { items, active, onChange, className } = props;
   return (
     <nav

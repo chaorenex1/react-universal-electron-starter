@@ -14,7 +14,7 @@ export interface TerminalPanelProps {
   inputSlot?: ReactNode;
 }
 
-export function TerminalPanel(props: TerminalPanelProps): JSX.Element {
+export function TerminalPanel(props: TerminalPanelProps) {
   const { className, output = '', inputSlot } = props;
   return (
     <div

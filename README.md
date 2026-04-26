@@ -15,7 +15,7 @@
 
 | 维度     | 技术                                  |
 | -------- | ------------------------------------- |
-| 框架     | React 18 + TypeScript 5               |
+| 框架     | React 19 + TypeScript 5               |
 | 构建     | Vite 5 / electron-vite 2 / Next.js 14 |
 | 桌面     | Electron 31 + electron-builder        |
 | 包管理   | pnpm 9.x workspace                    |
@@ -61,7 +61,7 @@ react-universal-electron-starter/
 
 ### 环境要求
 
-- Node.js >= 20.10
+- Node.js >= 22.10
 - pnpm >= 9.0
 - Windows / macOS / Linux
 

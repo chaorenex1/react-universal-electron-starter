@@ -9,7 +9,7 @@ import { createUserSlice, type UserSlice } from '../slices/user.slice';
 export const useUserStore = create<UserSlice>()(
   persist((...args) => ({ ...createUserSlice(...args) }), {
     name: STORAGE_KEYS.UserInfo,
-    storage: webStorage<UserSlice>(),
+    storage: webStorage<Partial<UserSlice>>(),
     partialize: (state) =>
       ({
         user: state.user,

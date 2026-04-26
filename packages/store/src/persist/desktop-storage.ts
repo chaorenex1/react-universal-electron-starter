@@ -13,16 +13,15 @@ interface ElectronStorageBridge {
   remove: (key: string) => Promise<void>;
 }
 
-declare global {
-  interface Window {
-    electron?: {
-      storage?: ElectronStorageBridge;
-    };
-  }
-}
+type ElectronWindow = Window & {
+  electron?: {
+    storage?: ElectronStorageBridge;
+  };
+};
 
 export function desktopStorage<T>(): PersistStorage<T> {
-  const bridge = typeof window !== 'undefined' ? window.electron?.storage : undefined;
+  const bridge =
+    typeof window !== 'undefined' ? (window as ElectronWindow).electron?.storage : undefined;
 
   if (!bridge) {
     return webStorage<T>();

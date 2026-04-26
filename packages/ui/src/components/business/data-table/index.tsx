@@ -24,7 +24,7 @@ export interface DataTableProps<T> {
   rowKey?: (row: T, index: number) => string;
 }
 
-export function DataTable<T>(props: DataTableProps<T>): JSX.Element {
+export function DataTable<T>(props: DataTableProps<T>) {
   const { columns, data, loading, empty, className, rowKey } = props;
 
   return (

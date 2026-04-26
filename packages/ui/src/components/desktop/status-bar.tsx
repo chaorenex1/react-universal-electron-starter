@@ -8,7 +8,7 @@ export interface StatusBarProps extends HTMLAttributes<HTMLDivElement> {
   right?: ReactNode;
 }
 
-export function StatusBar({ left, right, className, ...rest }: StatusBarProps): JSX.Element {
+export function StatusBar({ left, right, className, ...rest }: StatusBarProps) {
   return (
     <div
       className={cn(

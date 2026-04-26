@@ -4,7 +4,7 @@ import { useState } from 'react';
 
 import type { ThemeMode } from '@repo/types';
 
-export default function Settings(): JSX.Element {
+export default function Settings() {
   const [mode, setMode] = useState<ThemeMode>(() => getThemeMode());
 
   const update = (next: ThemeMode): void => {

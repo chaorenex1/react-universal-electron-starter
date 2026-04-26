@@ -22,7 +22,7 @@ export interface WindowTitlebarProps {
   onClose?: () => void;
 }
 
-export function WindowTitlebar(props: WindowTitlebarProps): JSX.Element {
+export function WindowTitlebar(props: WindowTitlebarProps) {
   const { title, left, center, isMaximized, className, onMinimize, onToggleMaximize, onClose } =
     props;
   return (

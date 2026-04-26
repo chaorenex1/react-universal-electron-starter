@@ -5,7 +5,7 @@ import { DesktopLayout } from '../layouts/desktop-layout';
 const Dashboard = lazyRoute(() => import('../pages/dashboard'));
 const Settings = lazyRoute(() => import('../pages/settings'));
 
-export const router = createAppRouter({
+export const router: ReturnType<typeof createAppRouter> = createAppRouter({
   mode: 'hash',
   routes: [
     {

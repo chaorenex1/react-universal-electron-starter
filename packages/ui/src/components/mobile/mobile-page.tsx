@@ -13,7 +13,7 @@ export interface MobilePageProps {
   className?: string;
 }
 
-export function MobilePage(props: MobilePageProps): JSX.Element {
+export function MobilePage(props: MobilePageProps) {
   const { title, left, right, children, bottomGap = 0, className } = props;
   return (
     <div className={cn('flex min-h-screen flex-col bg-background', className)}>

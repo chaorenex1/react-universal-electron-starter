@@ -11,7 +11,7 @@ export interface HeaderProps extends HTMLAttributes<HTMLElement> {
   right?: ReactNode;
 }
 
-export function Header({ left, center, right, className, ...rest }: HeaderProps): JSX.Element {
+export function Header({ left, center, right, className, ...rest }: HeaderProps) {
   return (
     <header
       className={cn('flex h-14 items-center gap-3 border-b bg-background px-4', className)}

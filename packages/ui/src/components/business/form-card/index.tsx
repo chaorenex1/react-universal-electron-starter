@@ -11,7 +11,7 @@ export interface FormCardProps {
   className?: string;
 }
 
-export function FormCard(props: FormCardProps): JSX.Element {
+export function FormCard(props: FormCardProps) {
   const { title, description, children, footer, className } = props;
   return (
     <Card className={className}>
